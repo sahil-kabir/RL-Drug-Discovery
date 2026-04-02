@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "734cbaf71efb2c24",
@@ -185,6 +185,9 @@
   },
   "active": "fb153652960b1fbe",
   "lastOpenFiles": [
+    "Pasted image 20260402191450.png",
+    "Pasted image 20260402191241.png",
+    "Pasted image 20260402191210.png",
     "Related Note.md",
     "Reinforcement Learning for Systems Pharmacology-Oriented and Personalized Drug Design.md",
     "Related Paper",
